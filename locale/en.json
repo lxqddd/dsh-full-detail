@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Full Process",
+    "description": "Shows each turn's reasoning and tool calls inline in the conversation, with Normal / Thinking / Verbose detail levels."
+  }
+}

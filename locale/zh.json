@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "完整过程",
+    "description": "在对话中展开每轮思考与工具调用，支持 Normal / Thinking / Verbose 三级详细程度。"
+  }
+}

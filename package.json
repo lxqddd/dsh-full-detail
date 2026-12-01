@@ -1,0 +1,54 @@
+{
+  "name": "dsh-full-detail",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Inline reasoning and tool-call viewer for DeepSeek Harness: show every thinking block and tool call of each turn in the conversation.",
+  "license": "MIT",
+  "author": "lxqddd",
+  "homepage": "https://github.com/lxqddd/dsh-full-detail#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lxqddd/dsh-full-detail.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lxqddd/dsh-full-detail/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "reasoning",
+    "thinking",
+    "tool-calls"
+  ],
+  "engines": {
+    "dsh": "^0.2.1-rc.4"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  }
+}
